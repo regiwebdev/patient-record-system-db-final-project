@@ -5,7 +5,7 @@ This repository holds the **PostgreSQL backend** of the Patient Record System. T
 (Python, OOP and PyQt6) is the PROG211 OOP 1 project, which uses this database.
 
 **Group members:** [Reginald Obededom Alex Michael Johnson - 905006260], [Sidi Mohamed Saccoh - 905005747], [Emmanuel Meemore Jones - 905006350], [Alhaji Dauda Kamara - 905006362], [Nathaniel Ernest Awoonor Renner - 90500]
-**OOP 1 repository:** _[link to the OOP GitHub repository]_
+**OOP 1 repository:** _(https://github.com/regiwebdev/patient-record-system-oop-final-project.git)_
 
 ## What the database stores
 | Table | Purpose |
