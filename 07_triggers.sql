@@ -84,7 +84,7 @@ SELECT name, national_id FROM patients WHERE name = 'Trigger Test';   -- it beca
 
 -- Trigger 2: complete an appointment, then try to re-open it.
 UPDATE appointments SET status = 'Completed' WHERE id = 5;
-UPDATE appointments SET status = 'Scheduled' WHERE id = 5;            -- ERROR on purpose
+-- UPDATE appointments SET status = 'Scheduled' WHERE id = 5;       -- ERROR on purpose (select this line, press Ctrl+/ to remove the --, then F5)
 
 -- Trigger 1: delete the test patient.
 DELETE FROM patients WHERE name = 'Trigger Test';
