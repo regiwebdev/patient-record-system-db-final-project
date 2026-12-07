@@ -71,11 +71,13 @@ $$;
 
 -- ---------------------------------------------------------------------
 -- TRY THEM: select ONE line and press F5. (Run in this order.)
+-- The two ERROR lines at the end are commented out so that running the whole file works.
+-- To show an error: select the line, press Ctrl+/ to remove the --, then press F5.
 -- ---------------------------------------------------------------------
 SELECT fn_patient_age(1);                          -- age of patient 1
 SELECT * FROM fn_patient_history(1);               -- history of patient 1
 CALL sp_book_appointment(1, 2, '2026-12-30');      -- books a new appointment
 SELECT * FROM v_appointment_details WHERE patient = 'Aminata Kamara';   -- see it (needs 04_views.sql)
 CALL sp_complete_appointment(1);                   -- appointment 1 becomes Completed
-CALL sp_book_appointment(999, 2, '2026-12-30');    -- ERROR on purpose: patient 999 does not exist
-CALL sp_book_appointment(1, 2, '2020-01-01');      -- ERROR on purpose: date in the past
+-- CALL sp_book_appointment(999, 2, '2026-12-30');    -- ERROR on purpose: patient 999 does not exist
+-- CALL sp_book_appointment(1, 2, '2020-01-01');      -- ERROR on purpose: date in the past
